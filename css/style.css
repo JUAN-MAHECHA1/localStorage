@@ -1,0 +1,79 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f4f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Formulario */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    outline: none;
+    flex: 1;
+}
+
+button {
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Texto de bienvenida */
+#saludo {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #444;
+}
+
+/* Botón eliminar */
+#borrar {
+    margin-top: 10px;
+    background: #dc3545;
+}
+
+#borrar:hover {
+    background: #a71d2a;
+}
+
+/* Link */
+a {
+    margin-top: 20px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
